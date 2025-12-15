@@ -1,0 +1,263 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: quicksand
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  box-sizing: border-box;
+  align-items: center;
+  width: 100%;
+  padding: 30px 10%;
+  background-color: #383838;
+
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.6),
+              inset 0 1px 2px rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  position: relative;
+  z-index: 10;
+}
+
+.logo p {
+  font-family: 'Playwrite DE SAS', cursive;
+  font-weight: 400;
+  font-size: 20px;
+  color: white;
+  margin-left: 10px;
+}
+
+ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 30px;
+}
+
+ul li a {
+  text-decoration: none;
+  color: #999;
+  transition: 0.5s;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+ul li a:hover {
+  background-color: aliceblue;
+  color: #F2BBB6;
+  padding: 10px 15px;
+  border-radius: 20px;
+}
+
+.actif{
+  background-color: #733D47;
+  border-radius: 20px;
+  padding: 10px 15px;
+  color: #F2BBB6;
+}
+
+html {
+  font-size: 14px;
+}
+
+body {
+  background: #f6f9fc;
+}
+
+h2 {
+  margin: 5%;
+  text-align: center;
+  font-size: 50px;
+  font-weight: normal;
+  font-family: amatic SC  
+}
+
+.contact-form {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  max-width: 680px;   
+  width: 100%;
+  margin-left: 10px;
+  padding: 2px;
+  border: 3px solid #ccc;
+  background: #fff;   
+}
+
+.form-row label {
+  text-align: left;    
+  width: auto;         
+  margin-bottom: 0.3rem; 
+}
+
+.form-row input[type="text"],
+.form-row input[type="email"],
+.form-row textarea {
+  flex: 6;
+  font: 1rem system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  padding: 0.6rem;
+  border: 1px solid #999;
+  border-radius: 6px;
+  width: 100%; 
+}
+
+.btn {
+  display: flex;
+  margin-top: 25px;
+  padding: 0.6rem 1rem;
+  background: #733D47;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: transform .12s ease, box-shadow .12s ease;
+}
+
+.btn:hover,
+.btn:focus {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f6f9fc;
+}
+
+main {
+  flex: 1;
+}
+
+footer {
+  position: relative;
+  left: 0;
+  right: 0;
+  margin-top: auto;
+  text-align: center;
+  padding: 20px;
+  background-color: #733D47;
+  color: white;
+  box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+  .form-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .form-row label {
+    text-align: left;
+    width: 100%;
+    margin-bottom: 0.25rem;
+  }
+
+  .form-actions {
+    justify-content: center;
+  }
+}
+
+footer{
+  text-align: center;
+  padding: 10px;
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    padding: 20px 5%;
+    gap: 15px;
+  }
+  
+  ul {
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    text-align: center;
+  }
+  
+  h2 {
+    font-size: 35px;
+    margin: 8% 3%;
+  }
+  
+  .contact-form {
+    max-width: 90%;
+    margin: 0 auto;
+    padding: 1.5rem;
+    gap: 1rem;
+  }
+  
+  .form-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .form-row label {
+    text-align: left;
+    width: 100%;
+    margin-bottom: 0.4rem;
+  }
+  
+  .form-actions {
+    justify-content: center;
+  }
+  
+  .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  header {
+    padding: 15px 3%;
+  }
+  
+  .logo p {
+    font-size: 18px;
+    margin-left: 0;
+  }
+  
+  ul li a {
+    font-size: 16px;
+  }
+  
+  h2 {
+    font-size: 28px;
+    margin: 10% 5%;
+  }
+  
+  .contact-form {
+    max-width: 95%;
+    padding: 1rem;
+    margin: 0 auto;
+    border-width: 2px;
+  }
+  
+  .form-row input[type="text"],
+  .form-row input[type="email"],
+  .form-row textarea {
+    font-size: 16px;
+    padding: 0.8rem;
+  }
+  
+  .btn {
+    padding: 0.8rem 1.2rem;
+    font-size: 1rem;
+  }
+  
+  footer {
+    padding: 15px 5px;
+    font-size: 0.9rem;
+  }
+}

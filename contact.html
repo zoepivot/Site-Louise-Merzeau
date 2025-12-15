@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&display=swap">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+    <header>
+        <div class="logo-div">
+            <div class="logo">
+                <p>LM</p> 
+            </div>
+       </div>
+       
+
+    <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="biographie.html">Biographie</a></li>
+        <li><a href="travaux.html">Travaux</a></li>
+        <li><a href="apropos.html">A propos</a></li>
+        <li><a href="contact.html"class="actif">Contact</a></li>
+    </ul>
+    </header>
+
+<h2>Me contacter</h2>
+
+<form action="https://formspree.io/f/mdkqldgb" method="POST">
+
+  <ul>
+    <li class="form-row">
+      <label for="name">Nom&nbsp;:</label>
+      <input type="text" id="name" name="user_name" required aria-required="true" />
+    </li>
+    <li class="form-row">
+      <label for="mail">E-mail&nbsp;:</label>
+      <input type="email" id="mail" name="user_mail" required aria-required="true" />
+    </li>
+    <li class="form-row">
+      <label for="msg">Message&nbsp;:</label>
+      <textarea id="msg" name="user_message" required aria-required="true"></textarea>
+    </li>
+    <li class="form-row form-actions">
+      <button type="submit" class="btn">Envoyer</button>
+    </li>
+  </ul>
+</form>
+
+  <footer>
+  <p>2025 - Site créé par Pivot Zoé</p>
+</footer>
+
+</body>
+</html>

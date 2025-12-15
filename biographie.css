@@ -1,0 +1,383 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: quicksand
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  box-sizing: border-box;
+  align-items: center;
+  width: 100%;
+  padding: 30px 10%;
+  background-color: #383838;
+
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.6),
+              inset 0 1px 2px rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  position: relative;
+  z-index: 10;
+}
+
+.logo p {
+  font-family: 'Playwrite DE SAS', cursive;
+  font-weight: 400;
+  font-size: 20px;
+  color: white;
+  margin-left: 10px;
+}
+
+ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 30px;
+}
+
+ul li a {
+  text-decoration: none;
+  color: #999;
+  transition: 0.5s;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+ul li a:hover {
+  background-color: aliceblue;
+  color: #F2BBB6;
+  padding: 10px 15px;
+  border-radius: 20px;
+}
+
+.actif{
+  background-color: #733D47;
+  border-radius: 20px;
+  padding: 10px 15px;
+  color: #F2BBB6;
+}
+
+html {
+  font-size: 14px;
+}
+
+body {
+  background: #f6f9fc;
+}
+
+h2 {
+  margin: 5%;
+  text-align: center;
+  font-size: 50px;
+  font-weight: normal;
+  font-family: amatic SC 
+  
+}
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  align-items: center; 
+  justify-content: center; 
+  margin: 40px auto;
+}
+
+.timeline__event {
+  margin-bottom: 20px;
+  position: relative;
+  display: flex;
+  border-radius: 6px;
+  align-self: center;
+  width: 50vw;
+}
+
+.timeline__event:nth-child(2n + 1) {
+  flex-direction: row-reverse;
+}
+
+.timeline__event__title {
+  font-size: 1.2rem;
+  line-height: 1.4;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: #733D47;
+  letter-spacing: 1.5px;
+}
+
+.timeline__event__content {
+  padding: 20px;
+  box-shadow: 0 30px 60px -12px rgba(50, 50, 93, 0.25),
+              0 18px 36px -18px rgba(0, 0, 0, 0.3),
+              0 -12px 36px -8px rgba(0, 0, 0, 0.025);
+  background: #fff;
+  width: calc(40vw - 84px);
+  border-radius: 0 6px 6px 0;
+}
+
+.timeline__event__date {
+  font-size: 1.5rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  padding: 0 20px;
+  border-radius: 6px 0 0 6px;
+}
+
+.timeline__event__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 20px;
+  border-radius: 100%;
+  width: 40px;
+  height: 40px;
+  position: relative;
+}
+
+.timeline__event__icon i {
+  font-size: 32px;
+}
+
+.timeline__event__icon::before {
+  content: "";
+  width: 2px;
+  height: 100%;
+  background: #080002;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: -1;
+  animation: fillTop 2s forwards 4s ease-in-out;
+}
+
+.timeline__event__icon::after {
+  content: "";
+  width: 100%;
+  height: 2px;
+  background: #080002;
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: -1;
+  animation: fillLeftOdd 2s forwards 4s ease-in-out;
+}
+
+.timeline__event--type1 .timeline__event__date {
+  color: #733D47;
+  background: #F2BBB6;
+}
+
+.timeline__event--type1 .timeline__event__title {
+  color: #733D47;
+}
+
+.timeline__event--type1 .timeline__event__icon {
+  background: #F2BBB6;
+}
+
+.timeline__event--type2 .timeline__event__date {
+  color: #DCF0F2;
+  background: #7CA69E;
+}
+
+.timeline__event--type2 .timeline__event__title {
+  color: #7CA69E;
+}
+
+.timeline__event--type2 .timeline__event__icon {
+  background: #DCF0F2;
+}
+
+.timeline__event--type3 .timeline__event__date {
+  color: #733D47;
+  background: #F2BBB6;
+}
+
+.timeline__event--type3 .timeline__event__title {
+  color: #733D47;
+}
+
+.timeline__event--type3 .timeline__event__icon {
+  background: #F2BBB6;
+}
+
+.timeline__event--type4 .timeline__event__date {
+  color: #DCF0F2;
+  background: #7CA69E;
+}
+
+.timeline__event--type4 .timeline__event__title {
+  color: #7CA69E;
+}
+
+.timeline__event--type4 .timeline__event__icon {
+  background: #DCF0F2;
+}
+
+.timeline__event--type5 .timeline__event__date {
+  color: #733D47;
+  background: #F2BBB6;
+}
+
+.timeline__event--type5 .timeline__event__title {
+  color: #733D47;
+}
+
+.timeline__event--type5 .timeline__event__icon {
+  background: #F2BBB6;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #733D47;
+  color: white;
+}
+
+@keyframes fillLeft {
+  100% {
+    right: 100%;
+  }
+}
+
+@keyframes fillTop {
+  100% {
+    top: 100%;
+  }
+}
+
+@keyframes fillLeftOdd {
+  100% {
+    left: 100%;
+  }
+}
+
+@media (max-width: 786px) {
+  .timeline__event {
+    flex-direction: column;
+    align-self: center;
+    width: 90%;
+  }
+
+  .timeline__event__content {
+    width: 100%;
+    border-radius: 6px;
+  }
+
+  .timeline__event__icon {
+    width: 100%;
+    height: auto;
+    border-radius: 0 0 5px 5px;
+    margin: 0;
+  }
+
+  .timeline__event__icon::before,
+  .timeline__event__icon::after {
+    display: none;
+  }
+
+  .timeline__event__date {
+    border-radius: 0;
+    padding: 20px;
+  }
+
+  .timeline__event:nth-child(2n + 1) {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    padding: 20px 5%;
+    gap: 15px;
+  }
+  
+  ul {
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    text-align: center;
+  }
+  
+  h2 {
+    font-size: 35px;
+    margin: 8%;
+  }
+  
+  .timeline__event {
+    flex-direction: column;
+    align-self: center;
+    width: 85%;
+  }
+  
+  .timeline__event:nth-child(2n + 1) {
+    flex-direction: column;
+  }
+  
+  .timeline__event__content {
+    width: calc(100% - 40px);
+    border-radius: 0 0 6px 6px;
+  }
+  
+  .timeline__event__date {
+    border-radius: 6px 6px 0 0;
+    padding: 15px;
+    font-size: 1.2rem;
+  }
+  
+  .timeline__event__icon {
+    width: 100%;
+    height: auto;
+    margin: 0;
+    padding: 10px 0;
+  }
+  
+  .timeline__event__icon::before,
+  .timeline__event__icon::after {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  header {
+    padding: 15px 3%;
+  }
+  
+  .logo p {
+    font-size: 18px;
+    margin-left: 0;
+  }
+  
+  ul li a {
+    font-size: 16px;
+    padding: 8px 12px;
+  }
+  
+  h2 {
+    font-size: 28px;
+    margin: 10% 3%;
+  }
+  
+  .timeline__event {
+    width: 95%;
+  }
+  
+  .timeline__event__title {
+    font-size: 1rem;
+  }
+  
+  .timeline__event__content {
+    padding: 15px;
+  }
+  
+  .timeline__event__date {
+    font-size: 1rem;
+    padding: 12px;
+  }
+}
